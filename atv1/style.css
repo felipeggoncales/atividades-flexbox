@@ -1,0 +1,9 @@
+.container {
+    display: flex;
+
+    & div {
+        width: 80px;
+        height: 80px;
+        background-color: blue;
+    }
+}

@@ -1,0 +1,9 @@
+.container {
+    width: 400px;
+    display: flex;
+
+    & div {
+        width: 60px;
+        height: 60px;
+    }
+}

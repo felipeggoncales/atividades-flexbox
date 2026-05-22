@@ -1,0 +1,10 @@
+.container {
+    width: 400px;
+    height: 300px;
+    display: flex;
+    border: 2px solid black;
+
+    & div {
+        height: 80px;
+    }
+}
